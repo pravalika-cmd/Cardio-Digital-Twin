@@ -1,0 +1,301 @@
+:root {
+  --primary: #0f4c81;
+  --accent: #3ba4e7;
+  --bg: #f5f8fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+
+  background:
+    radial-gradient(circle at top left, #e0f2fe, transparent 40%),
+    radial-gradient(circle at bottom right, #dbeafe, transparent 45%),
+    linear-gradient(180deg, #f1f5f9, #e2e8f0);
+
+  color: #1f2937;
+}
+
+
+
+header {
+  background: linear-gradient(135deg, #0f4c81, #123c5a);
+  color: white;
+  padding: 20px 40px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 1.8rem;
+}
+
+.name {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.upload-card,
+.results {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 36px;
+
+  /* More depth */
+  box-shadow:
+    0 20px 40px rgba(15, 76, 129, 0.12),
+    0 6px 12px rgba(0, 0, 0, 0.04);
+}
+
+
+h2 {
+  margin-top: 0;
+}
+
+.hint {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.upload-box {
+  border: 2px dashed #3ba4e7;
+  border-radius: 18px;
+  padding: 38px;
+
+  width: 100%;
+  max-width: 420px;
+
+  text-align: center;
+  font-size: 1rem;
+
+  background:
+    linear-gradient(180deg, #f8fbff, #eef6ff);
+
+  color: #1e40af;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.upload-box:hover {
+  background: linear-gradient(180deg, #eef6ff, #e0f2fe);
+  transform: translateY(-1px);
+}
+.upload-box:hover {
+  background: #e8f4fd;
+}
+
+button {
+  width: 260px;
+  padding: 14px;
+
+  background: linear-gradient(135deg, #0f4c81, #2563eb);
+  color: white;
+
+  border: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  cursor: pointer;
+
+  box-shadow: 0 12px 22px rgba(37, 99, 235, 0.35);
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+
+button:hover {
+  background: #0c3f6c;
+}
+
+#status {
+  text-align: center;
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.metric {
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.metric .label {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.metric .value {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.metric.highlight {
+  background: linear-gradient(135deg, #fee2e2, #fecaca);
+  color: #7f1d1d;
+}
+
+.hidden {
+  display: none;
+}
+
+.debug {
+  margin-top: 25px;
+}
+
+pre {
+  background: #020617;
+  color: #e5e7eb;
+  padding: 20px;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.upload-card h2 {
+  margin-bottom: 6px;
+}
+
+.upload-card .hint {
+  margin-bottom: 20px;
+  color: #64748b;
+}
+.upload-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  margin-top: 20px;
+}
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.feature {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(8px);
+
+  padding: 22px;
+  border-radius: 16px;
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.feature h4 {
+  margin-top: 0;
+}
+
+.feature p {
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+/* Animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fade-in 0.6s ease-out;
+}
+
+.slide-up {
+  animation: slide-up 0.8s ease-out;
+}
+
+/* Enhanced metric cards */
+.metric {
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.metric:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Container improvements for wide layout */
+.container {
+  max-width: 1400px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Better spacing */
+h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-size: 1.75rem;
+}
+
+h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+  color: var(--primary);
+}
+
+
+
